@@ -1,0 +1,3 @@
+Create a new scene "Node" and attache the script AudioManager.gd to it, then add SoundEffectPlayer nodes and attach them to the exported variables, also each SoundEffectPlayer must have AudioStreamPlayer attachement for there exported variable (just add that node and attach it)
+
+After finishing the previous step, just add the scene as a global, and use it to call audio manager method life play_sfx()...
